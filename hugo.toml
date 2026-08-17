@@ -1,0 +1,82 @@
+baseURL = "https://airestart.cc.cd/"
+defaultContentLanguage = "zh-cn"
+
+title = "AI Restart"
+
+theme = "PaperMod"
+
+
+[params]
+
+env = "production"
+
+description = "AI工具、ChatGPT教程、人工智能技术博客"
+
+keywords = [
+"AI",
+"ChatGPT",
+"人工智能",
+"AI工具",
+"编程教程"
+]
+
+ShowReadingTime = true
+ShowShareButtons = true
+ShowPostNavLinks = true
+ShowCodeCopyButtons = true
+
+ShowToc = true
+TocOpen = true
+
+
+[params.homeInfoParams]
+
+Title = "AI Restart"
+
+Content = """
+探索人工智能、编程技术和未来科技。
+分享AI工具、ChatGPT教程和自动化技巧。
+"""
+
+
+[markup]
+
+[markup.highlight]
+
+style = "github"
+[menu]
+
+[[menu.main]]
+
+name = "文章"
+
+url = "/posts/"
+
+weight = 1
+
+
+[[menu.main]]
+
+name = "关于"
+
+url = "/about/"
+
+weight = 2
+
+
+[[menu.main]]
+
+name = "隐私"
+
+url = "/privacy/"
+
+weight = 3
+
+
+[[menu.main]]
+
+name = "联系"
+
+url = "/contact/"
+
+weight = 4
